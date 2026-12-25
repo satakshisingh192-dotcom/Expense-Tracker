@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="add.css">
+</head>
+
+<body>
+  <div class="Add">
+    <div class="welcome">
+      <h3>Add Your transaction </h3>
+      <p>Keep track of your income and expenses easily</p>
+    </div>
+    <div class="AddInfo">
+
+
+      <h2>Add transaction</h2>
+      <form id="addExp">
+        <h3>Title</h3>
+        <input type="text" id="title" placeholder="enter title" required>
+        <h3>Amount</h3>
+        <input type="text" id="amount" placeholder="Enter amount" required>
+        <h3>Type</h3>
+        <select id="type" required>
+          <option value="expense"> Expense</option>
+          <option value="income">Income</option>
+        </select>
+        <h3>Category</h3>
+        <input type="text" id="category" placeholder="Enter category" required>
+        <h3>Date</h3>
+        <input type="date" id="date" required>
+        <h3>Description</h3>
+        <textarea id="description" placeholder="Enter description"></textarea>
+
+        <button type="submit">Add Transaction</button>
+
+
+      </form>
+    </div>
+  </div>
+  <script src="Add.js"></script>
+</body>
+
+</html>

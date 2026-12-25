@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="login.css">
+  <title>Expense Tracker</title>
+</head>
+
+<body>
+
+  <div class="auth-container">
+
+    <div class="auth-welcome">
+      <h1>Expense Tracker</h1>
+      <h2>Track • Manage • Save</h2>
+      <p>Take control of your finances and build a better tomorrow.</p>
+    </div>
+
+    <div class="auth-form">
+
+      <h2 id="Reg">Register</h2>
+      <form id="registerForm" autocomplete="off">
+        <input id="RegisterName" type="text" placeholder="Enter your name" required>
+        <input id="RegisterEmail" type="email" placeholder="Enter your email" required>
+        <input id="RegisterPass" type="password" autocomplete="new-password" placeholder="Enter your password" required>
+        <span id="toggleRegisterPass" style="cursor: pointer;">👁️</span>
+
+        <button type="submit">Register</button>
+      </form>
+      <h2 id="Log">Login</h2>
+
+      <form id="LoginForm" autocomplete="off">
+        <input id="LoginEmail" type="email" placeholder="Enter your email" required>
+        <input id="LoginPass" type="password" autocomplete="current-password" placeholder="Enter password" required>
+        <span id="toggleLoginPass" style="cursor: pointer;">👁️</span>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+
+
+  <div class="profile" hidden>
+    <div class="profile-avatar" id="userAvatar">U</div>
+
+    <div class="profile-info">
+      <h2 id="welcomeName">Hello, User!</h2>
+      <p id="welcomeEmail">user@example.com</p>
+    </div>
+    <button id="logoutBtn">Logout</button>
+  </div>
+  <section id="dashboard" hidden>
+
+
+
+    <div class="sidebar">
+
+      <h2>Expense Tracker</h2>
+
+      <div class="sidebar-links">
+
+        <button onclick="document.getElementById('dashboard').scrollIntoView()">Dashboard</button>
+
+        <button id="addTransactionBtn" onclick="window.location.href='Add.html'">Add Transaction</button>
+
+        <h3>Filter Transactions</h3>
+
+        <select id="filterType">
+          <option value="">All Types</option>
+          <option value="expense">Expense</option>
+          <option value="income">Income</option>
+        </select>
+
+        <select id="filterCategory">
+          <option value="">All Categories</option>
+          <option value="food">Food</option>
+          <option value="shopping">Shopping</option>
+          <option value="travel">Travel</option>
+        </select>
+
+        <h3>Sort Transactions</h3>
+
+        <select id="sortExpenses">
+          <option value="newest">Newest First</option>
+          <option value="oldest">Oldest First</option>
+          <option value="highest">Highest Amount</option>
+          <option value="lowest">Lowest Amount</option>
+        </select>
+        <label>Start Date:</label>
+        <input type="date" id="startDate">
+
+        <label>End Date:</label>
+        <input type="date" id="endDate">
+
+
+        <button type="button" id="clearFilters">Clear Filters</button>
+
+        <button onclick="window.location.href='budget.html'">Manage Budget</button>
+
+      </div>
+    </div>
+
+
+
+    <main class="main-cont">
+
+      <h3 id="dash">My Dashboard</h3>
+      <h3>Account summary</h3>
+      <div id="summary">
+        <p class="inc">Total Income :<span id="totalInc">0</span></p>
+        <p class="exp">Total Expense :<span id="totalExp">0</span></p>
+        <p class="rem">Remaining Balance :<span id="balance">0</span></p>
+      </div>
+      <div class="summary-sec">
+
+        <div>
+
+          <h3>Monthly Expense Summary</h3>
+          <div id="monthlySummary"></div>
+        </div>
+        <div>
+
+          <h3>Category Expense Summary</h3>
+          <div id="categorySummary"></div>
+        </div>
+      </div>
+      <hr>
+
+
+
+
+      <h3 class="Tran">My Transaction</h3>
+      <div id="expenseList"></div>
+      <hr>
+      <button id="prevPage">Previous</button>
+      <button id="nextPage">Next</button>
+
+
+    </main>
+  </section>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>

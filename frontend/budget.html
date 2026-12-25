@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="budget.css">
+</head>
+
+<body>
+  <div class="budget">
+    <div class="welcome">
+      <h1>Budget Management</h1>
+      <p>Plan wisely, spend better!</p>
+    </div>
+    <div class="budgetInfo">
+      <button class="back" onclick="window.location.href='index.html'"> &larr; Back</button>
+
+
+      <form id="budgetForm">
+        <input type="text" placeholder="Enter category" id="category" required>
+        <input type="number" placeholder="Enter amount" id="amount" required>
+        <input type="number" placeholder="Enter month" id="month" min="1" max="12" required>
+        <input type="number" placeholder="Enter year" id="year">
+        <button type="submit">ADD</button>
+      </form>
+      <h2>Budget Summary</h2>
+      <div id="budgetSummary"></div>
+      <div id="budgetList"></div>
+    </div>
+  </div>
+
+  <script src="budget.js"></script>
+</body>
+
+</html>

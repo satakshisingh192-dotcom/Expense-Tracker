@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Transaction</title>
+  <link rel="stylesheet" href="edit.css">
+</head>
+
+<body>
+  <div class="edit-cont">
+    <button onclick="window.location.href='index.html'" class="back-btn"> &larr; Back To Dahsboard</button>
+
+
+
+    <h1>Edit Transation </h1>
+    <form id="editForm">
+      <div class="edit-field">
+        <label for="title">Title</label>
+
+        <input type="text" id="title" placeholder="Enter title" required>
+
+
+      </div>
+      <div class="edit-field">
+        <label for="amount">Amount</label>
+
+        <input type="number" id="amount" placeholder="Enter amount" required>
+      </div>
+
+      <div class="edit-field">
+        <label for="type">Type</label>
+        <select id="type" required>
+          <option value="expense">Expense</option>
+          <option value="income">Income</option>
+        </select>
+      </div>
+      <div class="edit-field">
+        <label for="category">Category</label>
+        <input type="text" id="category" placeholder="Enter category" required>
+      </div>
+      <div class="edit-field">
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+      </div>
+
+      <div class="edit-field">
+        <label for="description">Description</label>
+        <textarea id="description" placeholder="Enter description"></textarea>
+      </div>
+
+
+
+      <button type="submit">Update Transaction</button>
+
+    </form>
+  </div>
+
+  <script src="edit.js"></script>
+
+
+</body>
+
+</html>

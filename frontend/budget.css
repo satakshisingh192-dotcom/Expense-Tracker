@@ -1,0 +1,218 @@
+body {
+  margin: 0;
+  background-color: #f5f3df;
+  font-family: Arial, sans-serif;
+  color: #263d2b;
+}
+
+.budget {
+  width: 90%;
+  margin: 30px auto;
+}
+
+.budget h1 {
+  font-size: 36px;
+  color: #294832;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.budget p {
+  text-align: center;
+  font-size: 17px;
+  color: #687c5b;
+  margin-bottom: 30px;
+}
+
+.budgetInfo {
+  background-color: #fffdf2;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #d8dfc4;
+  box-shadow: 0 4px 12px rgba(38, 61, 43, 0.08);
+  margin-top: 30px;
+}
+
+#budgetForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#budgetForm input {
+  padding: 12px;
+  border: 1px solid #c5d1b8;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #ffffff;
+  outline: none;
+}
+
+#budgetForm input:focus {
+  border-color: #456b4a;
+}
+
+#budgetForm button {
+  padding: 12px 25px;
+  background-color: #294832;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#budgetForm button:hover {
+  background-color: #456b4a;
+}
+
+.budgetInfo h2 {
+  color: #294832;
+  font-size: 24px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #d8dfc4;
+  padding-bottom: 10px;
+}
+
+#budgetSummary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.welcome h1 {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 50px;
+}
+
+.welcome p {
+  font-family: cursive;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+#budgetSummary div {
+  background-color: #e5ead7;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #c5d1b8;
+  box-shadow: 0 3px 8px rgba(38, 61, 43, 0.08);
+}
+
+#budgetList div {
+  background-color: #fffdf2;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 12px;
+  border: 1px solid #d8dfc4;
+  box-shadow: 0 3px 8px rgba(38, 61, 43, 0.08);
+}
+
+
+.back {
+  padding: 10px;
+  background-color: #294832;
+  color: beige;
+  border-radius: 15px;
+  border: none;
+  margin-bottom: 20px;
+}
+
+#budgetList button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.budget-card {
+  background-color: #e5ead7;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #c5d1b8;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(38, 61, 43, 0.08);
+}
+
+.budget-card h3 {
+  color: #294832;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+#budgetList>div {
+  padding: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#budgetList h3 {
+  margin: 0;
+  font-size: 24px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+  color: #294832;
+}
+
+#budgetList p {
+  margin: 5px 0;
+  font-size: 20px;
+  font-family: cursive;
+}
+
+.budget-card p {
+  background-color: transparent;
+  padding: 5px;
+  margin: 5px 0;
+  text-align: left;
+}
+
+#budgetList button:first-of-type {
+  background-color: #dce8c8;
+  color: #294832;
+}
+
+#budgetList button:last-of-type {
+  background-color: #e8c5bd;
+  color: #783b32;
+}
+
+@media (max-width: 600px) {
+  .budget {
+    width: 95%;
+  }
+
+  .budget h1 {
+    font-size: 27px;
+  }
+
+  #budgetForm {
+    flex-direction: column;
+  }
+
+  #budgetForm input,
+  #budgetForm button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #budgetSummary {
+    grid-template-columns: 1fr;
+  }
+}
+
+#budgetSummary p {
+  background-color: #e5ead7;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 0;
+  font-size: 16px;
+  color: #294832;
+}
